@@ -1,22 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    domains: ['images.unsplash.com', 'plus.unsplash.com', 'lh3.googleusercontent.com'],
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',
-      },
-    ],
-  },
-  i18n: {
-    locales: ['ar', 'en'],
-    defaultLocale: 'ar',
-    localeDetection: true,
-  },
-  experimental: {
-    optimizePackageImports: ['lucide-react'],
-  },
-};
+  output: 'export',
+  distDir: 'dist',
+}
 
-module.exports = nextConfig;
+module.exports = nextConfig
